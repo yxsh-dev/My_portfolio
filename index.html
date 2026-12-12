@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yashitha | Information Technology Student and Aspiring Software Developer</title>
+  <meta name="description"
+    content="Portfolio of Yashitha , a final-year Information Technology student interested in web, software and application development.">
+  <meta name="theme-color" content="#100c08">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- ===== SVG ICON SPRITE ===== -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-github" viewBox="0 0 24 24">
+        <path fill="currentColor"
+          d="M12 .5A11.5 11.5 0 0 0 8.4 22.9c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z" />
+      </symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24">
+        <path fill="currentColor"
+          d="M20.4 20.4h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.1zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.4H3.6V9h3.5v11.4z" />
+      </symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+          d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm0 1.5 8 6 8-6" />
+      </symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+          d="M5 3h3.5l1.8 4.5-2.2 1.4a11 11 0 0 0 5.5 5.5l1.4-2.2L20 14v3.5a1.5 1.5 0 0 1-1.6 1.5C10.800 18.600 5.400 13.200 5 4.600A1.500 1.500 0 0 1 5 3z" />
+      </symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+          d="M12 21s-6.500-5.800-6.500-11a6.500 6.500 0 0 1 13 0c0 5.200-6.500 11-6.500 11zm0-8a3 3 0 1 0 0-6 3 3 0 0 0 0 6z" />
+      </symbol>
+      <symbol id="i-download" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+          d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14" />
+      </symbol>
+      <symbol id="i-expand" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+          d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7" />
+      </symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+          d="M5 12h14m-6-6 6 6-6 6" />
+      </symbol>
+      <symbol id="i-down" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+          d="M12 5v14m-6-6 6 6 6-6" />
+      </symbol>
+      <symbol id="i-external" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+          d="M14 4h6v6m0-6-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" />
+      </symbol>
+      <symbol id="i-web" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+          d="m8 8-4 4 4 4m8-8 4 4-4 4m-2.500-11-3 14" />
+      </symbol>
+      <symbol id="i-python" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+          d="M4 17V7a2 2 0 0 1 2-2h6v3H8v3h8a2 2 0 0 1 2 2v1M20 7v10a2 2 0 0 1-2 2h-6v-3h4v-3H8" />
+        <circle cx="9" cy="6.500" r=".8" fill="currentColor" />
+        <circle cx="15" cy="17.500" r=".8" fill="currentColor" />
+      </symbol>
+      <symbol id="i-db" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <ellipse cx="12" cy="6" rx="7" ry="3" />
+          <path d="M5 6v6c0 1.700 3.100 3 7 3s7-1.300 7-3V6M5 12v6c0 1.700 3.100 3 7 3s7-1.300 7-3v-6" />
+        </g>
+      </symbol>
+      <symbol id="i-chart" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+          d="M4 20V4m0 16h16M8 16v-4m4 4V8m4 8v-6" />
+      </symbol>
+      <symbol id="i-git" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="6" cy="5.500" r="2" />
+          <circle cx="6" cy="18.500" r="2" />
+          <circle cx="18" cy="9" r="2" />
+          <path d="M6 7.500v9M18 11c0 3-4 3-8.500 5.500" />
+        </g>
+      </symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+          d="M12 3v4m0 10v4M3 12h4m10 0h4m-15-6 3 3m6 6 3 3m0-12-3 3m-6 6-3 3" />
+      </symbol>
+      <symbol id="i-cap" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+          d="m2 9 10-5 10 5-10 5L2 9zm4 3v5c0 1 2.500 3 6 3s6-2 6-3v-5" />
+      </symbol>
+      <symbol id="i-brief" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+          d="M4 8h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1zm5 0V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3M3 13h18" />
+      </symbol>
+      <symbol id="i-badge" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="9" r="5" />
+          <path d="m8.500 13.500-1.500 7 5-3 5 3-1.500-7" />
+        </g>
+      </symbol>
+      <symbol id="i-cloud" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+          d="M7 18a4.500 4.500 0 0 1-.5-9A6 6 0 0 1 18 10a4 4 0 0 1-.5 8H7z" />
+      </symbol>
+      <symbol id="i-office" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="4" y="3" width="16" height="18" rx="2" />
+          <path d="M8 8h8M8 12h8M8 16h5" />
+        </g>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- Animated background for the whole page (Velaris component) -->
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="site-header" id="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="brand" aria-label="Yashitha , home">
+        <span class="brand-mark" aria-hidden="true">YM</span>
+        <span class="brand-name">Yashitha </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#experience" class="nav-link">Training</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#contact" class="nav-link nav-cta nav-hire">Hire Me</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">Information Technology Student &middot; Tamil Nadu, India</p>
+          <h1 id="hero-title" class="reveal"><span class="hi">Hi, I'm</span> <span class="name-badge">Yashitha</span>
+          </h1>
+          <p class="hero-role reveal" aria-live="off">
+            <span class="role-prefix">I'm a</span>
+            <span class="typed" id="typed"
+              data-words='["Web Developer","Aspiring Software Developer","Technology Enthusiast"]'>Web
+              Developer</span><span class="caret" aria-hidden="true"></span>
+          </p>
+          <p class="hero-lead reveal">An aspiring developer who enjoys turning ideas into practical digital experiences.
+          </p>
+          <p class="hero-sub reveal">I'm a final-year B.Tech Information Technology student building web and AI-assisted
+            applications with HTML, CSS, JavaScript, Python and Flask. I'm looking for an entry-level role where I can
+            contribute, learn from a team and keep growing.</p>
+          <div class="hero-actions reveal">
+            <button type="button" class="btn btn-primary btn-magic" id="seeWork" aria-haspopup="dialog">
+              <svg class="ico" aria-hidden="true">
+                <use href="#i-spark" />
+              </svg>See my work</button>
+            <a href="assets/YASH_resume.pdf" class="btn btn-ghost" download="Yashitha_Murugan_Resume.pdf">Download
+              Resume
+              <svg class="ico" aria-hidden="true">
+                <use href="#i-download" />
+              </svg></a>
+            <a href="#contact" class="btn btn-text">Contact Me</a>
+          </div>
+          <ul class="social-row reveal" aria-label="Social links">
+            <li><a href="https://github.com/yxsh-dev" target="_blank" rel="noopener noreferrer" class="social"
+                aria-label="GitHub profile (opens in new tab)"><svg class="ico" aria-hidden="true">
+                  <use href="#i-github" />
+                </svg><span>GitHub</span></a></li>
+            <li><a href="https://www.linkedin.com/in/yashitha-murugan-a15b2b2bb/" target="_blank"
+                rel="noopener noreferrer" class="social" aria-label="LinkedIn profile (opens in new tab)"><svg
+                  class="ico" aria-hidden="true">
+                  <use href="#i-linkedin" />
+                </svg><span>LinkedIn</span></a></li>
+          </ul>
+        </div>
+
+        <!-- Hero visual: portrait in a glowing frame -->
+        <div class="hero-visual reveal">
+          <div class="orb" aria-hidden="true"></div>
+          <div class="ring ring-1" aria-hidden="true"></div>
+          <div class="ring ring-2" aria-hidden="true"></div>
+          <div class="hero-photo">
+            <div class="photo-glow" aria-hidden="true"></div>
+            <img src="assets/yashitha.jpg" width="720" height="777" alt="Portrait of Yashitha Murugan" decoding="async">
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll to About section"><span></span></a>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-col-left reveal">
+            <header class="section-head about-head">
+              <p class="section-kicker">01 &middot; About</p>
+              <h2 id="about-title">A student who learns by building.</h2>
+            </header>
+
+            <div class="about-text">
+              <p>The programming languages I know and build with are <strong>HTML</strong>, <strong>CSS</strong>,
+                <strong>JavaScript</strong>, <strong>Python</strong> and <strong>SQL</strong> (with MySQL). I use them
+                to
+                create responsive web pages and AI-assisted web applications.
+              </p>
+              <p>I've built an AI health assistant (Medicare AI), a number plate recognition system (Bus ANPR) and a
+                responsive gym website. I'm now looking for an entry-level IT role where I can apply what I've learned,
+                work with a team and keep growing.</p>
+            </div>
+
+            <div class="snapshot about-snapshot">
+              <p class="snap-label">Currently pursuing</p>
+              <p class="snap-title">B.Tech Information Technology</p>
+              <p class="snap-sub">P.S.V. College of Engineering and Technology</p>
+              <dl class="snap-list">
+                <div>
+                  <dt>Duration</dt>
+                  <dd>2023 &ndash; 2027</dd>
+                </div>
+                <!-- EDIT CGPA HERE: change the value in data-cgpa and the visible text together. Verify against your latest semester mark sheet. -->
+                <div>
+                  <dt>CGPA</dt>
+                  <dd><span id="cgpa" data-cgpa="8.12">8.12</span></dd>
+                </div>
+                <div>
+                  <dt>Location</dt>
+                  <dd>Tirupattur, Tamil Nadu, India</dd>
+                </div>
+                <div>
+                  <dt>Languages</dt>
+                  <dd>English, Tamil, Kannada (speaking)</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+
+          <aside class="about-col-right reveal" aria-label="Code showcase and strengths">
+            <div class="about-code" aria-hidden="true">
+              <div class="orb about-orb"></div>
+              <div class="ring ring-1 about-ring-1"></div>
+              <div class="ring ring-2 about-ring-2"></div>
+              <div class="stack about-stack">
+                <div class="glass glass-back"></div>
+                <div class="glass glass-mid"></div>
+                <div class="glass glass-front">
+                  <div class="code-bar"><i></i><i></i><i></i><span>portfolio.js</span></div>
+                  <pre class="code about-code-pre"><span class="c-k">const</span> <span class="c-v">developer</span> = {
+  name: <span class="c-s">"Yashitha"</span>,
+  focus: [<span class="c-s">"Web"</span>, <span class="c-s">"Python"</span>, <span class="c-s">"AI"</span>],
+  learning: <span class="c-k">true</span>,
+  seeking: <span class="c-s">"entry-level IT"</span>,
+};</pre>
+                </div>
+              </div>
+              <div class="chip chip-a about-chip-a"><svg class="ico">
+                  <use href="#i-web" />
+                </svg>HTML &middot; CSS &middot; JS</div>
+              <div class="chip chip-b about-chip-b"><svg class="ico">
+                  <use href="#i-python" />
+                </svg>Python &middot; Flask</div>
+              <div class="chip chip-c about-chip-c"><svg class="ico">
+                  <use href="#i-db" />
+                </svg>MySQL</div>
+            </div>
+
+            <ul class="strengths about-strengths" aria-label="Strengths">
+              <li><strong>Quick learner</strong><span>Comfortable picking up new tools and frameworks.</span></li>
+              <li><strong>Communication</strong><span>Clear when explaining ideas and asking questions.</span></li>
+              <li><strong>Problem-solving</strong><span>Enjoy breaking issues down and debugging.</span></li>
+              <li><strong>Adaptability</strong><span>Ready to work across different technologies.</span></li>
+              <li><strong>Teamwork</strong><span>Value shared goals and open collaboration.</span></li>
+              <li><strong>Curiosity</strong><span>Always interested in learning new technologies.</span></li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===== SKILLS ===== -->
+    <section class="section section-alt" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">02 &middot; Technical Skills</p>
+          <h2 id="skills-title">Tools I work with.</h2>
+        </header>
+        <div class="skills-grid">
+          <article class="card skill reveal">
+            <span class="skill-icon"><svg class="ico" aria-hidden="true">
+                <use href="#i-web" />
+              </svg></span>
+            <h3>Web Development</h3>
+            <ul class="tags">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+          </article>
+          <article class="card skill reveal">
+            <span class="skill-icon"><svg class="ico" aria-hidden="true">
+                <use href="#i-python" />
+              </svg></span>
+            <h3>Programming</h3>
+            <ul class="tags">
+              <li>Python</li>
+            </ul>
+          </article>
+          <article class="card skill reveal">
+            <span class="skill-icon"><svg class="ico" aria-hidden="true">
+                <use href="#i-db" />
+              </svg></span>
+            <h3>Database</h3>
+            <ul class="tags">
+              <li>MySQL</li>
+            </ul>
+          </article>
+          <article class="card skill reveal">
+            <span class="skill-icon"><svg class="ico" aria-hidden="true">
+                <use href="#i-chart" />
+              </svg></span>
+            <h3>Data Analysis</h3>
+            <ul class="tags">
+              <li>Microsoft Excel</li>
+              <li>Basic Data Analysis</li>
+            </ul>
+          </article>
+          <article class="card skill reveal">
+            <span class="skill-icon"><svg class="ico" aria-hidden="true">
+                <use href="#i-git" />
+              </svg></span>
+            <h3>Tools</h3>
+            <ul class="tags">
+              <li>Git</li>
+              <li>GitHub</li>
+            </ul>
+          </article>
+          <article class="card skill reveal">
+            <span class="skill-icon"><svg class="ico" aria-hidden="true">
+                <use href="#i-spark" />
+              </svg></span>
+            <h3>AI and Development</h3>
+            <ul class="tags">
+              <li>Generative AI</li>
+              <li>Gemini API</li>
+              <li>Flask</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">03 &middot; Featured Projects</p>
+          <h2 id="projects-title">Things I've built.</h2>
+          <p class="section-note">Every project preview below is a screenshot of the actual project. Select a screenshot
+            to enlarge it.</p>
+        </header>
+
+        <!-- Project 1: featured -->
+        <article class="project project-featured reveal">
+          <div class="project-visual project-media">
+            <button type="button" class="shot shot-main" data-lightbox data-group="medicare"
+              data-full="assets/medicare/medicare-1-home.jpg" data-caption="Medicare AI landing page"
+              aria-label="Enlarge screenshot: Medicare AI landing page">
+              <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>Landing page</span></span>
+              <img src="assets/medicare/medicare-1-home.jpg" width="1280" height="587"
+                alt="Medicare AI landing page with the headline 'Your health deserves better understanding' and a Get Started button"
+                decoding="async">
+              <span class="shot-zoom" aria-hidden="true"><svg class="ico">
+                  <use href="#i-expand" />
+                </svg>Enlarge</span>
+            </button>
+            <ul class="gallery" aria-label="More Medicare AI screenshots">
+              <li><button type="button" class="shot shot-thumb" data-lightbox data-group="medicare"
+                  data-full="assets/medicare/medicare-2-register.jpg" data-caption="Create account (user registration)"
+                  aria-label="Enlarge screenshot: registration form">
+                  <img src="assets/medicare/medicare-2-register.jpg" width="700" height="861"
+                    alt="Medicare AI registration form with name, email, password and confirm password fields"
+                    loading="lazy" decoding="async"><span class="thumb-cap">Registration</span></button></li>
+              <li><button type="button" class="shot shot-thumb" data-lightbox data-group="medicare"
+                  data-full="assets/medicare/medicare-3-dashboard.jpg" data-caption="User dashboard"
+                  aria-label="Enlarge screenshot: user dashboard">
+                  <img src="assets/medicare/medicare-3-dashboard.jpg" width="1280" height="598"
+                    alt="Medicare AI dashboard welcoming the user with a Start Conversation button" loading="lazy"
+                    decoding="async"><span class="thumb-cap">Dashboard</span></button></li>
+              <li><button type="button" class="shot shot-thumb" data-lightbox data-group="medicare"
+                  data-full="assets/medicare/medicare-4-chat.jpg"
+                  data-caption="AI health assistant with text and voice input"
+                  aria-label="Enlarge screenshot: AI assistant chat screen">
+                  <img src="assets/medicare/medicare-4-chat.jpg" width="1280" height="585"
+                    alt="Medicare AI assistant screen with a message box and microphone button for voice input"
+                    loading="lazy" decoding="async"><span class="thumb-cap">AI assistant</span></button></li>
+            </ul>
+          </div>
+          <div class="project-body">
+            <p class="project-label">Featured &middot; AI web application</p>
+            <h3>Medicare AI</h3>
+            <p>An AI-powered health information assistant where users can ask questions by text or voice. It is designed
+              to share general health information, not to give medical diagnosis or prescriptions.</p>
+            <ul class="feature-list" aria-label="Features">
+              <li>User registration and login</li>
+              <li>AI health assistant</li>
+              <li>Text-based chat</li>
+              <li>Voice input</li>
+              <li>General health information</li>
+            </ul>
+            <ul class="tags">
+              <li>Python</li>
+              <li>Flask</li>
+              <li>MySQL</li>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Gemini API</li>
+            </ul>
+            <div class="project-links">
+              <a class="btn btn-primary btn-sm" href="https://github.com/yxsh-dev/Medicare_AI" target="_blank"
+                rel="noopener noreferrer"><svg class="ico" aria-hidden="true">
+                  <use href="#i-github" />
+                </svg>View on GitHub<span class="sr-only"> (opens in new tab)</span></a>
+            </div>
+          </div>
+        </article>
+
+        <div class="project-row">
+          <!-- Project 2 -->
+          <article class="project project-featured reveal">
+            <div class="project-visual project-media">
+              <button type="button" class="shot shot-main" data-lightbox data-group="anpr"
+                data-full="assets/bus-anpr/anpr-1-dashboard-header.jpg" data-caption="Bus ANPR dashboard header"
+                aria-label="Enlarge screenshot: Bus ANPR dashboard header">
+                <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>Bus ANPR Dashboard</span></span>
+                <img src="assets/bus-anpr/anpr-1-dashboard-header.jpg" width="1280" height="587"
+                  alt="Bus ANPR Dashboard heading with the subtitle Live Number Plate Detection" loading="lazy"
+                  decoding="async">
+                <span class="shot-zoom" aria-hidden="true"><svg class="ico">
+                    <use href="#i-expand" />
+                  </svg>Enlarge</span>
+              </button>
+              <ul class="gallery gallery-equal" aria-label="More Bus ANPR screenshots">
+                <li><button type="button" class="shot shot-thumb" data-lightbox data-group="anpr"
+                    data-full="assets/bus-anpr/anpr-2-live-camera.jpg" data-caption="Live camera view of a number plate"
+                    aria-label="Enlarge screenshot: live camera view of a number plate">
+                    <img src="assets/bus-anpr/anpr-2-live-camera.jpg" width="1400" height="646"
+                      alt="Bus ANPR dashboard Live Camera panel showing a number plate in the camera feed"
+                      loading="lazy" decoding="async"><span class="thumb-cap">Live camera</span></button>
+                </li>
+                <li><button type="button" class="shot shot-thumb" data-lightbox data-group="anpr"
+                    data-full="assets/bus-anpr/anpr-3-records.jpg" data-caption="Entry and exit records grouped by date"
+                    aria-label="Enlarge screenshot: entry and exit records">
+                    <img src="assets/bus-anpr/anpr-3-records.jpg" width="1400" height="619"
+                      alt="Dashboard tables listing bus numbers with time and Entry or Exit status, grouped by date"
+                      loading="lazy" decoding="async"><span class="thumb-cap">Entry and exit records</span></button>
+                </li>
+              </ul>
+            </div>
+            <div class="project-body">
+              <p class="project-label">Computer vision &middot; Database management</p>
+              <h3>Bus ANPR <small>Automatic Number Plate Recognition</small></h3>
+              <p>A camera-based system that recognises bus number plates with image processing and OCR, then records
+                each bus's entry and exit in MySQL and shows the records on a web dashboard.</p>
+              <ul class="feature-list feature-list-1" aria-label="Features">
+                <li>Automatic number plate recognition from a camera feed</li>
+                <li>Entry and exit tracking with timestamps</li>
+                <li>Registration numbers extracted using OCR</li>
+                <li>Recognised numbers and timestamps stored in MySQL</li>
+                <li>Entry and exit records shown on a web dashboard</li>
+              </ul>
+              <ul class="tags">
+                <li>Python</li>
+                <li>OpenCV</li>
+                <li>EasyOCR</li>
+                <li>Flask</li>
+                <li>MySQL</li>
+              </ul>
+              <div class="project-links"><a class="btn btn-primary btn-sm" href="https://github.com/yxsh-dev/Bus-ANPR"
+                  target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true">
+                    <use href="#i-github" />
+                  </svg>View on GitHub<span class="sr-only"> (Bus ANPR, opens in new tab)</span></a></div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project project-featured reveal">
+            <div class="project-visual project-media">
+              <button type="button" class="shot shot-main" data-lightbox data-group="gym"
+                data-full="assets/muscle-gym/gym-1-home.jpg" data-caption="Muscle Gym homepage"
+                aria-label="Enlarge screenshot: Muscle Gym homepage">
+                <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>Homepage</span></span>
+                <img src="assets/muscle-gym/gym-1-home.jpg" width="1500" height="698"
+                  alt="Muscle Gym homepage with the headline 'Build your stronger self' over a photo of a gym, with Join the Gym and Explore Programs buttons"
+                  loading="lazy" decoding="async">
+                <span class="shot-zoom" aria-hidden="true"><svg class="ico">
+                    <use href="#i-expand" />
+                  </svg>Enlarge</span>
+              </button>
+              <ul class="gallery" aria-label="More Muscle Gym screenshots">
+                <li><button type="button" class="shot shot-thumb" data-lightbox data-group="gym"
+                    data-full="assets/muscle-gym/gym-2-programs.jpg" data-caption="Six fitness program cards"
+                    aria-label="Enlarge screenshot: Programs">
+                    <img src="assets/muscle-gym/gym-2-programs.jpg" width="1500" height="686"
+                      alt="Six program cards: weight training, cardio, CrossFit, steam room, yoga and Zumba, and personal training"
+                      loading="lazy" decoding="async"><span class="thumb-cap">Programs</span></button></li>
+                <li><button type="button" class="shot shot-thumb" data-lightbox data-group="gym"
+                    data-full="assets/muscle-gym/gym-3-schedule.jpg" data-caption="Weekly workout schedule"
+                    aria-label="Enlarge screenshot: Schedule">
+                    <img src="assets/muscle-gym/gym-3-schedule.jpg" width="1500" height="680"
+                      alt="Weekly schedule table listing the training and gym hours for Monday to Saturday"
+                      loading="lazy" decoding="async"><span class="thumb-cap">Schedule</span></button></li>
+                <li><button type="button" class="shot shot-thumb" data-lightbox data-group="gym"
+                    data-full="assets/muscle-gym/gym-4-registration.jpg"
+                    data-caption="Membership registration page (demo form)"
+                    aria-label="Enlarge screenshot: Registration">
+                    <img src="assets/muscle-gym/gym-4-registration.jpg" width="1500" height="685"
+                      alt="Gym registration page with a form for name, age, email, phone, program and fitness goal"
+                      loading="lazy" decoding="async"><span class="thumb-cap">Registration</span></button></li>
+              </ul>
+            </div>
+            <div class="project-body">
+              <p class="project-label">Responsive front end &middot; Web development</p>
+              <h3>Muscle Gym <small>Fitness Website</small></h3>
+              <p>A responsive fitness website for a gym, built with a clear layout that presents the gym, its training
+                programs and weekly timings, and links to a separate membership registration page.</p>
+              <ul class="feature-list feature-list-1" aria-label="Features">
+                <li>Modern homepage with fitness background imagery</li>
+                <li>About section</li>
+                <li>Six fitness program cards</li>
+                <li>Weekly workout schedule</li>
+                <li>Separate gym membership registration page</li>
+                <li>Membership form with personal details, program selection and fitness goal</li>
+              </ul>
+              <p class="demo-note"><strong>Demo form:</strong> the registration form is a front-end design demo. It does
+                not save information to a database.</p>
+              <ul class="tags">
+                <li>HTML5</li>
+                <li>CSS3</li>
+              </ul>
+              <div class="project-links"><a class="btn btn-primary btn-sm"
+                  href="https://github.com/yxsh-dev/Muscle_Gym-Website" target="_blank" rel="noopener noreferrer"><svg
+                    class="ico" aria-hidden="true">
+                    <use href="#i-github" />
+                  </svg>View on GitHub<span class="sr-only"> (Muscle Gym, opens in new tab)</span></a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EDUCATION ===== -->
+    <section class="section section-alt" id="education" aria-labelledby="edu-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">04 &middot; Education</p>
+          <h2 id="edu-title">Academic background.</h2>
+        </header>
+        <ol class="timeline">
+          <li class="tl-item reveal">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <div class="card tl-card">
+              <p class="tl-date">2023 &ndash; 2027</p>
+              <h3>B.Tech Information Technology</h3>
+              <p class="tl-org">P.S.V. College of Engineering and Technology</p>
+              <p class="tl-meta">CGPA: <span data-cgpa-mirror>8.12</span></p>
+            </div>
+          </li>
+          <li class="tl-item reveal">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <div class="card tl-card">
+              <p class="tl-date">2022 &ndash; 2023</p>
+              <h3>Higher Secondary Education</h3>
+              <p class="tl-org">C.S.I Girls Matric Higher Secondary School</p>
+              <p class="tl-meta">Percentage: 78.67%</p>
+            </div>
+          </li>
+          <li class="tl-item reveal">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <div class="card tl-card">
+              <p class="tl-date">2020 &ndash; 2021</p>
+              <h3>SSLC</h3>
+              <p class="tl-org">C.S.I Girls Matric Higher Secondary School</p>
+              <p class="tl-meta">Passed</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== INTERNSHIPS ===== -->
+    <section class="section" id="experience" aria-labelledby="exp-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">05 &middot; Internships and Training</p>
+          <h2 id="exp-title">Hands-on learning.</h2>
+        </header>
+        <div class="cards-3">
+          <article class="card info-card reveal">
+            <span class="skill-icon"><svg class="ico" aria-hidden="true">
+                <use href="#i-web" />
+              </svg></span>
+            <h3>Web Development Internship Training</h3>
+            <p class="info-org">NSIC Technical Services Centre</p>
+          </article>
+          <article class="card info-card reveal">
+            <span class="skill-icon"><svg class="ico" aria-hidden="true">
+                <use href="#i-brief" />
+              </svg></span>
+            <h3>Full Stack Java Developer Internship</h3>
+            <p class="info-org">15-day internship</p>
+          </article>
+          <article class="card info-card reveal">
+            <span class="skill-icon"><svg class="ico" aria-hidden="true">
+                <use href="#i-cap" />
+              </svg></span>
+            <h3>Industrial Training in Telecom Technologies</h3>
+            <p class="info-org">BSNL, Vellore</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CERTIFICATIONS ===== -->
+    <section class="section section-alt" id="certifications" aria-labelledby="cert-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">06 &middot; Certifications</p>
+          <h2 id="cert-title">Courses completed.</h2>
+        </header>
+        <div class="cards-2">
+          <article class="card cert reveal">
+            <span class="skill-icon"><svg class="ico" aria-hidden="true">
+                <use href="#i-cloud" />
+              </svg></span>
+            <div>
+              <h3>Cloud Computing</h3>
+              <p class="info-org">NPTEL</p>
+            </div>
+          </article>
+          <article class="card cert reveal">
+            <span class="skill-icon"><svg class="ico" aria-hidden="true">
+                <use href="#i-office" />
+              </svg></span>
+            <div>
+              <h3>MS Office</h3>
+              <p class="info-org">Rural and Urban Computer Literacy Promotion Council</p>
+              <p class="cert-meta">3-month course &middot; April 2023 &ndash; June 2023</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <div class="contact-intro">
+            <p class="section-kicker">07 &middot; Contact</p>
+            <h2 id="contact-title">Let's connect.</h2>
+            <p>I'm open to entry-level opportunities in software and web development. The quickest way to reach me is by
+              email.</p>
+            <a href="mailto:yashithamurugan@gmail.com?subject=Hello%20Yashitha" class="btn btn-primary">Send an Email
+              <svg class="ico" aria-hidden="true">
+                <use href="#i-mail" />
+              </svg></a>
+          </div>
+          <ul class="contact-list">
+            <li><a href="mailto:yashithamurugan@gmail.com"><span class="c-ico"><svg class="ico" aria-hidden="true">
+                    <use href="#i-mail" />
+                  </svg></span><span><small>Email</small>yashithamurugan@gmail.com</span></a></li>
+            <li><a href="tel:+918940766167"><span class="c-ico"><svg class="ico" aria-hidden="true">
+                    <use href="#i-phone" />
+                  </svg></span><span><small>Phone</small>+91 89407 66167</span></a></li>
+            <li><a href="https://github.com/yxsh-dev" target="_blank" rel="noopener noreferrer"><span class="c-ico"><svg
+                    class="ico" aria-hidden="true">
+                    <use href="#i-github" />
+                  </svg></span><span><small>GitHub</small>github.com/yxsh-dev</span></a></li>
+            <li><a href="https://www.linkedin.com/in/yashitha-murugan-a15b2b2bb/" target="_blank"
+                rel="noopener noreferrer"><span class="c-ico"><svg class="ico" aria-hidden="true">
+                    <use href="#i-linkedin" />
+                  </svg></span><span><small>LinkedIn</small>Yashitha Murugan</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Yashitha Murugan. All rights reserved.</p>
+      <a href="#home" class="to-top">Back to top <svg class="ico" aria-hidden="true" style="transform:rotate(-90deg)">
+          <use href="#i-arrow" />
+        </svg></a>
+    </div>
+  </footer>
+
+  <!-- "See my work" quick glimpse -->
+  <dialog class="glimpse" id="glimpse" aria-labelledby="glimpse-title">
+    <div class="glimpse-sparkles" aria-hidden="true"></div>
+    <button type="button" class="lb-btn lb-close" id="glimpseClose" aria-label="Close preview">&times;</button>
+    <div class="glimpse-inner">
+      <p class="section-kicker">A quick glimpse</p>
+      <h2 id="glimpse-title">Three things I've built.</h2>
+      <ul class="glimpse-grid">
+        <li class="g-card" style="--i:0">
+          <img src="assets/medicare/medicare-1-home.jpg" alt="Medicare AI landing page" decoding="async">
+          <div class="g-body">
+            <h3>Medicare AI</h3>
+            <p>AI health assistant with text and voice input.</p>
+            <span class="g-tags">Python &middot; Flask &middot; Gemini API</span>
+          </div>
+        </li>
+        <li class="g-card" style="--i:1">
+          <img src="assets/bus-anpr/anpr-1-dashboard-header.jpg" alt="Bus ANPR dashboard header" decoding="async">
+          <div class="g-body">
+            <h3>Bus ANPR</h3>
+            <p>Number plate recognition with entry and exit records.</p>
+            <span class="g-tags">OpenCV &middot; EasyOCR &middot; MySQL</span>
+          </div>
+        </li>
+        <li class="g-card" style="--i:2">
+          <img src="assets/muscle-gym/gym-1-home.jpg" alt="Muscle Gym homepage" decoding="async">
+          <div class="g-body">
+            <h3>Muscle Gym</h3>
+            <p>Responsive fitness website with programs and schedule.</p>
+            <span class="g-tags">HTML5 &middot; CSS3</span>
+          </div>
+        </li>
+      </ul>
+      <a href="#projects" class="glimpse-scroll" id="glimpseMore"><span>To know more, scroll down</span>
+        <svg class="ico" aria-hidden="true">
+          <use href="#i-down" />
+        </svg></a>
+    </div>
+  </dialog>
+
+  <!-- Screenshot viewer -->
+  <dialog class="lightbox" id="lightbox" aria-label="Screenshot viewer">
+    <figure class="lb-figure">
+      <img id="lbImg" alt="">
+      <figcaption id="lbCap"></figcaption>
+    </figure>
+    <button type="button" class="lb-btn lb-close" id="lbClose" aria-label="Close preview">&times;</button>
+    <button type="button" class="lb-btn lb-prev" id="lbPrev" aria-label="Previous screenshot">&#8249;</button>
+    <button type="button" class="lb-btn lb-next" id="lbNext" aria-label="Next screenshot">&#8250;</button>
+  </dialog>
+
+</body>
+
+</html>
